@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #7a1f4b;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 55px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.cta-btn {
+    background: #ffd700;
+    color: #000;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    padding: 130px 0 80px;
+    background: linear-gradient(135deg, #7a1f4b, #4b0f2a);
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero img {
+    max-width: 100%;
+    margin: 40px 0;
+    border-radius: 12px;
+}
+
+/* Sections */
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #7a1f4b;
+}
+
+/* Courses */
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Why Us */
+.why-us {
+    background: #fff;
+}
+
+.why-us ul {
+    max-width: 800px;
+    margin: auto;
+    list-style: none;
+}
+
+.why-us li {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+}
+
+/* CTA */
+.cta-section {
+    background: #7a1f4b;
+    color: #fff;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #4b0f2a;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
+/* Admissions Section */
+.admissions-section {
+    background: linear-gradient(135deg, #fff4d6, #ffe9b3);
+    padding: 80px 0;
+}
+
+.admissions-box {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 50px 30px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.admissions-box h2 {
+    color: #7a1f4b;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.admissions-box p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Action buttons layout */
+.admissions-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Call button */
+.call-btn {
+    background: #7a1f4b;
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.05rem;
+}
+
+/* Header Admissions highlight */
+.admissions-highlight {
+    background: #ffd700;
+    color: #000;
+}
